@@ -30,6 +30,11 @@ namespace SecondProj.Controllers
 
         }
 
+        public IActionResult Checkmethod()
+        {
+            return View();
+        }
+
 
     }
 }
